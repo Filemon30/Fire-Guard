@@ -40,3 +40,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# generated maplibre worker (synced by scripts/sync-maplibre-worker.mjs)
+/public/maplibre-gl-worker.mjs
+/public/maplibre-gl-shared.mjs
