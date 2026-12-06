@@ -1,7 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  redirects() {
+    return ["/fire-responder/sign-in", "/establishment-owner/sign-in"].map(
+      (source) => ({ source, destination: "/sign-in", permanent: false }),
+    );
+  },
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
