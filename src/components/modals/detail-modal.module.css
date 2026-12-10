@@ -1,0 +1,25 @@
+.modal {
+  inset: 0;
+  width: min(720px, calc(100vw - 28px));
+  max-height: min(84dvh, 680px);
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+  background: var(--panel);
+  color: var(--text);
+}
+
+.modal[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.modal::backdrop {
+  background: rgb(0 0 0 / 68%);
+}
+
+.modal > footer:empty {
+  display: none;
+}
